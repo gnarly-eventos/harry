@@ -1,17 +1,5 @@
 {
  "atualizado_em": "2026-11-13T20:45:00-03:00",
- "fonte": "snapshot inicial",
- "eventos": [
-  {
-   "id": "s37c10b",
-   "nome": "ESTREIA: Festa do Harry Styles em BELO HORIZONTE - Avenida Barbacena, 33 (Véspera de Feriado)",
-   "inicio": "2026-12-07T23:00:00-03:00",
-   "fim": "2026-12-08T05:00:00-03:00",
-   "publicado": true,
-   "cancelado": false,
-   "cidade": "Belo Horizonte",
-   "local": "DOM Multieventos",
-   "link": "https://www.sympla.com.br/evento__3653899"
-  }
- ]
+ "fonte": "sem eventos (BH cancelado)",
+ "eventos": []
 }

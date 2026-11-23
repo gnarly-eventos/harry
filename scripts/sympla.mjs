@@ -47,6 +47,7 @@ const marca = nome => /harry/i.test(nome);
 try {
   const brutos = [];
   for (const [i, t] of tokens.entries()) brutos.push(...await eventosDaConta(t, i + 1));
+  const ajustes = JSON.parse(await readFile(new URL("../ajustes.json", import.meta.url), "utf8").catch(() => "{}")).eventos || {};
   const vistos = new Set();
   const eventos = brutos
     .map(e => ({
@@ -61,6 +62,7 @@ try {
       link: e.url || ""
     }))
     .filter(e => marca(e.nome) && e.publicado && !e.cancelado && e.inicio)
+    .filter(e => !(ajustes[e.id] && ajustes[e.id].ocultar))
     .filter(e => !vistos.has(e.id) && vistos.add(e.id))
     .sort((a, b) => new Date(a.inicio) - new Date(b.inicio));
 
